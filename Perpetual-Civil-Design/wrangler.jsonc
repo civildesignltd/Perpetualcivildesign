@@ -14,7 +14,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "perpetual-civil-design"
+      "service": "perpetualcivildesign"
     }
   ],
   "observability": {
