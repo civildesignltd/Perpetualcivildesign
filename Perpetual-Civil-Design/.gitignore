@@ -1,0 +1,27 @@
+node_modules/
+.env
+.env.*
+.env.local
+!.env.example
+.vercel/
+.next/
+out/
+build/
+scratch/
+*.tsbuildinfo
+.open-next/
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Secrets & Certificates
+*.pem
+*.key
+*.cert
+*.crt
+
+# System & Editor
+.DS_Store
+Thumbs.db
+*.log
